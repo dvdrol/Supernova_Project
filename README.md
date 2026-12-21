@@ -2,6 +2,6 @@
 
 2D pixel-art game developed as an UrFU IRIT-RTF Project 2026 using Construct 3
 
-# Последний и самый актуальный файл - с припиской alpha.
+# Последний и самый актуальный файл - Swordflasher.
 
 Мануал: https://www.construct.net/en/make-games/manuals/construct-3/scripting/scripting-reference/iruntime
